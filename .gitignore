@@ -1,0 +1,4 @@
+data/nurbeauty_live.db*
+__pycache__/
+*.pyc
+*.log
